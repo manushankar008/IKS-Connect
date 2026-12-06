@@ -1,11 +1,35 @@
+# Python environments and caches
 venv/
+.venv/
+env/
 __pycache__/
-*.pyc
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
 
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Source documents and generated processing artifacts
+data/sources/**/*.pdf
 data/extracted/
 data/chunks/
+data/metadata/
+*.faiss
+*.index
+*.pkl
+*.joblib
 
-# Source PDFs
-data/sources/**/*.pdf
-
-.env
+# Local databases, logs, and editor files
+*.db
+*.sqlite
+*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
